@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Video Library | EmpowerHer Defense</title>
+  <meta charset="UTF-8">
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: #fafafd; color: #222;}
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 16px 5%; background: #fff; border-bottom: 1px solid #ececec;}
+    .logo { font-weight: bold; font-size: 20px;}
+    nav ul { display: flex; gap: 24px; list-style: none;}
+    nav ul li a { color: #5e2bdc; text-decoration: none;}
+    .btn { padding: 10px 20px; background: #d1c4e9; border-radius: 4px; color: #2a1756; text-decoration: none; border: none; cursor: pointer; font-weight: bold;}
+    main { padding: 40px 5%;}
+    .video-filters button { margin: 8px 4px; padding: 8px 16px; border-radius: 6px; background: #d1c4e9; border: none; cursor: pointer;}
+    .video-list { display: flex; gap: 24px; flex-wrap: wrap; margin: 18px 0;}
+    .video-card { background: #fff; border-radius: 12px; padding: 16px; box-shadow: 0 1px 8px #ececec; width: 260px;}
+    .video-card img { width:100%; border-radius:10px; margin-bottom:8px;}
+    .tag { display: inline-block; background: #5e2bdc; color: #fff; padding: 3px 10px; border-radius: 5px; font-size:12px;}
+    .views { display: inline-block; margin-left: 8px; color: #888;}
+    aside.trainer-list { margin-top: 40px;}
+    .trainer-card { background: #fff; border-radius: 12px; padding: 13px; margin-bottom: 12px; display: flex; align-items: center; gap: 15px;}
+    .trainer-card img { width: 50px; height: 50px; border-radius: 50%;}
+  </style>
+</head>
+<body>
+  <nav>
+    <span class="logo">EmpowerHer Defense</span>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="videos.html">Videos</a></li>
+      <li><a href="training.html">Training</a></li>
+      <li><a href="safety-tips.html">Safety Tips</a></li>
+    </ul>
+    <a href="login.html" class="btn">Sign Out</a>
+  </nav>
+  <main>
+    <h1>Video Library</h1>
+    <div class="video-filters">
+      <button>All</button>
+      <button>Beginner</button>
+      <button>Intermediate</button>
+      <button>Advanced</button>
+      <button>Situational</button>
+    </div>
+    <section class="video-list">
+      <div class="video-card">
+        <img src="Blocking_technique_demonstration_photo_823816d9.png" alt="Basic Blocking Techniques">
+        <h3>Basic Blocking Techniques for Beginners</h3>
+        <div style="position:relative; display:inline-block;">
+          <img src="your_thumbnail.jpg" alt="Video Title" style="width:100%;border-radius:10px;">
+            <a class="play-btn" href="https://drive.google.com/file/d/1V8yqyO788g89bEXi-eEipsU4DV56iuDO/view?usp=drive_link" target="_blank" 
+               style="position:absolute;left:230%;top:50%;transform:translate(-50%,-50%);
+                      width:50px;height:50px;background:rgba(162,89,247,0.88);border-radius:50%;
+                      display:flex;align-items:center;justify-content:center;box-shadow:0 2px 7px #b09beb81;
+                      border:none;cursor:pointer;transition:background 0.2s;">
+             <svg viewBox="0 0 100 100" width="28" height="28">
+                <polygon fill="#fff" points="40,30 75,50 40,70"/>
+             </svg>
+           </a>
+        </div>
+
+        <span class="tag">Beginner</span>
+        
+      </div>
+      <div class="video-card">
+        <img src="Ground_defense_technique_photo_3c732256.png" alt="Ground Defense Fundamentals">
+        <h3>Ground Defense Fundamentals</h3>
+         <div style="position:relative; display:inline-block;">
+          <img src="your_thumbnail.jpg" alt="Video Title" style="width:100%;border-radius:10px;">
+            <a class="play-btn" href="https://drive.google.com/file/d/1wa1eVY68YQQP5a0HqZEpRDetghON5wIg/view?usp=drive_link" target="_blank" 
+               style="position:absolute;left:250%;top:50%;transform:translate(-50%,-50%);
+                      width:50px;height:50px;background:rgba(162,89,247,0.88);border-radius:50%;
+                      display:flex;align-items:center;justify-content:center;box-shadow:0 2px 7px #b09beb81;
+                      border:none;cursor:pointer;transition:background 0.2s;">
+             <svg viewBox="0 0 100 100" width="28" height="28">
+                <polygon fill="#fff" points="40,30 75,50 40,70"/>
+             </svg>
+           </a>
+        </div>
+        <span class="tag" style="background:#A259F7;">Intermediate</span>
+   
+      </div>
+      <div class="video-card">
+        <img src="Striking_technique_training_photo_211cc302.png" alt="Powerful Strike Techniques">
+        <h3>Powerful Strike Techniques and Combinations</h3>
+         <div style="position:relative; display:inline-block;">
+          <img src="your_thumbnail.jpg" alt="Video Title" style="width:100%;border-radius:10px;">
+            <a class="play-btn" href="https://drive.google.com/file/d/1VZNdnnNq3qFzSFe3jQS81OZoOGNa_3WS/view?usp=drive_link" target="_blank" 
+               style="position:absolute;left:240%;top:50%;transform:translate(-50%,-50%);
+                      width:50px;height:50px;background:rgba(162,89,247,0.88);border-radius:50%;
+                      display:flex;align-items:center;justify-content:center;box-shadow:0 2px 7px #b09beb81;
+                      border:none;cursor:pointer;transition:background 0.2s;">
+             <svg viewBox="0 0 100 100" width="28" height="28">
+                <polygon fill="#fff" points="40,30 75,50 40,70"/>
+             </svg>
+           </a>
+        </div>
+        <span class="tag" style="background:#1400a3;">Advanced</span>
+        
+      </div>
+      <div class="video-card">
+        <img src="Advanced_moves_demonstration_photo_909c5e77.png" alt="Multiple Attacker Scenarios">
+        <h3>Multiple Attacker Scenarios</h3>
+         <div style="position:relative; display:inline-block;">
+          <img src="your_thumbnail.png" alt="Video Title" style="width:100%; border-radius:5px;">
+            <a class="play-btn" href="https://drive.google.com/file/d/1oLAEJY2JogCCzp-gMdZ6eKvHBA5JuWJt/view?usp=drive_link" target="_blank" 
+               style="position:absolute;left:230%;top:50%;transform:translate(-50%,-50%);
+                      width:50px;height:50px;background:rgba(162,89,247,0.88);border-radius:50%;
+                      display:flex;align-items:center;justify-content:center;box-shadow:0 2px 7px #b09beb81;
+                      border:none;cursor:pointer;transition:background 0.2s;">
+             <svg viewBox="0 0 100 100" width="28" height="28">
+                <polygon fill="#fff" points="40,30 75,50 40,70"/>
+             </svg>
+           </a>
+        </div>
+        <span class="tag" style="background:#1400a3;">Advanced</span>
+        
+      </div>
+    </section>
+    <aside class="trainer-list">
+      <h2>Featured Trainers</h2>
+      <div class="trainer-card">
+        <img src="Hispanic_female_trainer_headshot_055c8ff8..png" alt="Sarah Martinez">
+        <div>
+          <h3>Sarah Martinez</h3>
+          <p>12 years • 3,500+ students</p>
+          <span>Specializations: Street Defense, Krav Maga</span>
+        </div>
+      </div>
+      <div class="trainer-card">
+        <img src="Asian_female_trainer_headshot_0e6f0c90.png" alt="Jennifer Chen">
+        <div>
+          <h3>Jennifer Chen</h3>
+          <p>10 years • 2,800+ students</p>
+          <span>Specializations: Brazilian Jiu-Jitsu, Ground Defense</span>
+        </div>
+      </div>
+      <div class="trainer-card">
+        <img src="Black_female_trainer_headshot_cd652418.png" alt="Michael Rodriguez">
+        <div>
+          <h3>Michael Rodriguez</h3>
+          <p>15 years • 4,200+ students</p>
+          <span>Specializations: Striking, Combat Sports, Fitness</span>
+        </div>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>

@@ -1,0 +1,50 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: #fafafd;
+  color: #222;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 5%;
+  background: #fff;
+  border-bottom: 1px solid #ececec;
+}
+.logo { font-weight: bold; }
+nav ul { display: flex; gap: 24px; list-style: none; }
+nav ul li a { color: #5e2bdc; text-decoration: none; }
+.btn { padding: 10px 20px; background: #d1c4e9; border-radius: 4px; color: #2a1756; text-decoration: none; border: none; cursor: pointer; font-weight: bold; }
+.btn.highlight { background: #A259F7; color: #fff; }
+.hero { padding: 40px 5%; background: #ece4f6; border-radius: 12px; }
+.hero-img { max-width: 350px; float: right; border-radius: 12px; }
+.stats { display: flex; justify-content: center; gap: 48px; padding: 30px 0; font-size: 1.2em; background: #fff; }
+.mission { display: flex; gap: 40px; align-items: center; padding: 40px 5%; }
+.mission div { flex: 1; }
+.mission img { border-radius: 12px; max-width: 350px; }
+.quick-links { display: flex; gap: 36px; justify-content: center; margin: 24px 0; }
+.quick-links a { padding: 22px 44px; background: #fff; border-radius: 10px; text-decoration: none; color: #792bdc; font-weight: bold; box-shadow: 0 4px 12px #eee; }
+.cta { background: #ede7f6; padding: 44px 0; text-align: center; margin: 20px 0; border-radius: 10px; }
+footer { text-align: center; padding: 18px; background: #f5f5fa; border-top: 1px solid #ececec; margin-top: 36px;}
+.split-layout { display: flex; min-height: 100vh; }
+.split-left, .split-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background: #fafafd;
+}
+.form-box { width: 340px; padding: 40px; background: #fff; border-radius: 8px; box-shadow: 0 3px 16px #eee; display: flex; flex-direction: column; gap: 14px; }
+.form-box input { padding: 12px; border-radius: 6px; border: 1px solid #d1c4e9; }
+.video-filters button { margin: 8px 4px; padding: 8px 16px; border-radius: 6px; background: #d1c4e9; border: none; cursor: pointer; }
+.video-list, .tips-grid, .programs { display: flex; gap: 24px; flex-wrap: wrap; justify-content: center; margin: 24px 0; }
+.video-card, .program-card, .tip-card { background: #fff; border-radius: 12px; padding: 19px; box-shadow: 0 1px 8px #ececec; width: 310px; margin: 12px 0; }
+aside.trainer-list { margin: 40px 0; }
+.trainer-card { background: #fff; border-radius: 12px; padding: 13px; margin-bottom: 12px; display: flex; align-items: center; gap: 16px; }
+.trainer-card img { width: 50px; height: 50px; border-radius: 50%; }
+.resources ul { list-style: none; padding: 0; }
+.resources ul li { background: #fcf8ff; padding: 8px 14px; margin: 8px 0; border-radius: 9px; color: #6a219c; font-weight: 600;}
+.download { text-align: center; margin: 28px 0; }
+.popular { color: #fff; background: #A259F7; border-radius: 5px; padding: 2px 8px; margin-left: 8px; font-size: 0.84em; }

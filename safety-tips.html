@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Safety Tips | EmpowerHer Defense</title>
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: #fafafd; color: #222;}
+    .topbar {
+      background: #272F48;
+      color: #fff;
+      font-size: 13px;
+      padding: 7px 0;
+      text-align: center;
+      letter-spacing: .1em;
+    }
+    nav { 
+      display: flex; 
+      justify-content: space-between; 
+      align-items: center;
+      padding: 18px 5%;
+      background: #fff;
+      border-bottom: 1px solid #ececec;
+    }
+    .logo { font-weight: bold; font-size: 18px;}
+    nav ul { display: flex; gap: 30px; list-style: none; margin: 0; padding: 0;}
+    nav ul li a { color: #5e2bdc; text-decoration: none; font-weight: 500;}
+    nav ul li a.active, .nav-btns .btn.accent { background: #f4effe; color: #A259F7; border-radius: 6px;}
+    .nav-btns { display: flex; gap: 10px; }
+    .btn { padding: 10px 22px; background: #d1c4e9; border-radius: 4px; color: #2a1756; text-decoration: none; border: none; cursor: pointer; font-weight: 600;}
+    .btn.accent { background: #A259F7; color: #fff;}
+    .safety-header { text-align: center; padding: 50px 0 25px 0; background: linear-gradient(180deg, #f3eaff 0%, #fcfbfd 100%);}
+    .safety-header h1 { font-size: 2.25em; font-weight: bold; margin-bottom: 16px; color: #25138a;}
+    .safety-header p { color: #888; font-size: 1.15em; margin-top: 5px; }
+    .tip-cards-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px 20px;
+      justify-content: center;
+      margin: 20px auto 40px auto;
+      max-width: 1140px;
+    }
+    .tip-card {
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 2px 12px #ede9fa;
+      border: 1px solid #eee;
+      padding: 24px 20px 16px 20px;
+      width: 288px;
+      min-height: 105px;
+      text-align: left;
+      color: #4c179c;
+      font-weight: 500;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+    .tip-label { color: #A259F7; font-size: 0.88em; font-weight: bold; letter-spacing: .05em; }
+    .tip-title { font-size: 1.08em; font-weight: bold; margin-bottom: 6px; color: #442b99;}
+    .tip-desc { color: #777; font-weight: 400; font-size: 0.97em; }
+    .emergency-wrap { background: #fcf1f8; padding: 56px 0 44px 0; margin-top: 0; text-align: center;}
+    .emergency-box {
+      margin: 0 auto;
+      max-width: 550px;
+      background: #fff;
+      border-radius: 11px;
+      padding: 27px 30px 16px 30px;
+      box-shadow: 0 1px 8px #ebb;
+      text-align: left;
+      border: 1px solid #f1d7e8;
+    }
+    .emergency-box h3 { font-size: 1.17em; color: #b84560; margin: 0 0 7px 0; font-weight: bold; }
+    .emergency-table {
+      width: 100%;
+      border-spacing: 0;
+      font-size: 1.05em;
+      margin-top: 15px;
+    }
+    .emergency-table td { padding: 4px 8px; }
+    .important { color: #e01c4d; font-weight: bold; }
+    .helpline { color: #A259F7; font-weight: bold; }
+    .download-wrap { background: none; text-align: center; padding: 52px 0 48px 0;}
+    .dl-box {
+      display: inline-block;
+      background: #f5edfc;
+      border-radius: 13px;
+      padding: 36px 30px 28px 30px;
+      min-width: 390px;
+      max-width: 99vw;
+    }
+    .dl-title { color: #381096; font-size: 1.16em; font-weight: 600; margin-bottom: 7px;}
+    .dl-desc { color: #666; font-size: 1.03em; margin-bottom: 19px;}
+    .btn.dl { background: #A259F7; color: #fff; font-size: 1.01em; padding: 10px 40px;}
+    @media (max-width: 1100px) {
+      .tip-cards-grid { max-width: 690px; }
+    }
+    @media (max-width: 700px) {
+      nav, .footer-grid { flex-direction: column; gap: 10px;}
+      .tip-cards-grid { flex-direction: column; gap: 14px; align-items:center;}
+      .emergency-box, .dl-box { min-width:0; width:90vw;}
+      .download-wrap { padding:32px 0;}
+    }
+  </style>
+</head>
+<body>
+  
+  <nav>
+    <span class="logo">EmpowerHer Defense</span>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="videos.html">Videos</a></li>
+      <li><a href="training.html">Training</a></li>
+      <li><a href="safety-tips.html" class="active">Safety Tips</a></li>
+    </ul>
+    <div class="nav-btns">
+      <a href="login.html" class="btn">Sign Out</a>
+      <a href="signup.html" class="btn accent">Start Training</a>
+    </div>
+  </nav>
+
+  <div class="safety-header">
+    <h1>Knowledge is Power</h1>
+    <p>Essential safety tips and strategies to help you stay aware,<br>
+      prepared, and protected</p>
+  </div>
+
+  <section class="tip-cards-grid">
+    <div class="tip-card">
+      <span class="tip-label">AWARENESS</span>
+      <span class="tip-title">Trust Your Instincts</span>
+      <span class="tip-desc">If something feels wrong, act on your instincts and remove yourself from the situation as soon as possible.</span>
+    </div>
+    <div class="tip-card">
+      <span class="tip-label">AWARENESS</span>
+      <span class="tip-title">Know Your Surroundings</span>
+      <span class="tip-desc">Stay alert to what's happening around you, especially in unfamiliar places or at night.</span>
+    </div>
+    <div class="tip-card">
+      <span class="tip-label">PREVENTION</span>
+      <span class="tip-title">Use the Buddy System</span>
+      <span class="tip-desc">Whenever possible, travel with a friend, especially at night or in isolated areas.</span>
+    </div>
+    <div class="tip-card">
+      <span class="tip-label">PREVENTION</span>
+      <span class="tip-title">Keep Phone Accessible</span>
+      <span class="tip-desc">Carry your phone in an easily accessible spot in case you need to call for help quickly.</span>
+    </div>
+    <div class="tip-card">
+      <span class="tip-label">PREVENTION</span>
+      <span class="tip-title">Vehicle Safety</span>
+      <span class="tip-desc">Check your car before entering, lock doors while driving, and never pick up strangers.</span>
+    </div>
+    <div class="tip-card">
+      <span class="tip-label">PREVENTION</span>
+      <span class="tip-title">Home Security</span>
+      <span class="tip-desc">Always lock doors and windows, and avoid sharing your location or routines online.</span>
+    </div>
+    <div class="tip-card">
+      <span class="tip-label">PHYSICAL TECHNIQUES</span>
+      <span class="tip-title">Verbal De-escalation</span>
+      <span class="tip-desc">Use words and a calm tone to diffuse tension. Firm, loud voice can also deter attackers and attract attention.</span>
+    </div>
+    <div class="tip-card">
+      <span class="tip-label">PHYSICAL TECHNIQUES</span>
+      <span class="tip-title">Create Distance</span>
+      <span class="tip-desc">If threatened, prioritize getting to a safe distance rather than engaging physically unless absolutely necessary.</span>
+    </div>
+    <div class="tip-card">
+      <span class="tip-label">PHYSICAL TECHNIQUES</span>
+      <span class="tip-title">Target Vulnerable Points</span>
+      <span class="tip-desc">If you must defend yourself physically, aim for the attacker's eyes, nose, throat, or groin for maximum effect.</span>
+    </div>
+    <div class="tip-card">
+      <span class="tip-label">EMERGENCY RESPONSE</span>
+      <span class="tip-title">Emergency Response</span>
+      <span class="tip-desc">Call for help immediately and give your location clearly and calmly.</span>
+    </div>
+    <div class="tip-card">
+      <span class="tip-label">EMERGENCY RESPONSE</span>
+      <span class="tip-title">Report Incidents</span>
+      <span class="tip-desc">Report any suspicious behavior or incidents to authorities and your community for follow-up support.</span>
+    </div>
+    <div class="tip-card">
+      <span class="tip-label">DIGITAL SAFETY</span>
+      <span class="tip-title">Digital Safety</span>
+      <span class="tip-desc">Safeguard personal information, use strong passwords, and avoid sharing travel plans online.</span>
+    </div>
+  </section>
+
+  <div class="emergency-wrap">
+    <div class="emergency-box">
+      <h3>Emergency Resources</h3>
+      <div style="color:#888; font-size:0.98em; margin-bottom: 12px;">
+        Keep these numbers accessible. Don't hesitate to reach out for help.
+      </div>
+      <table class="emergency-table">
+        <tr>
+          <td class="important">National Emergency</td>
+          <td class="important"><a href="tel:911" style="color:#e01c4d;text-decoration:none;">100</a></td>
+        </tr>
+        <tr>
+          <td class="important">National Domestic Violence Hotline</td>
+          <td><a href="tel:18007997233" style="color:#e45382;text-decoration:none;font-weight:bold;">1-800-799-7233</a></td>
+        </tr>
+        <tr>
+          <td class="helpline">RAINN National Sexual Assault Hotline</td>
+          <td><a href="tel:18006564673" style="color:#A259F7;text-decoration:none;font-weight:bold;">1-800-656-4673</a></td>
+        </tr>
+        <tr>
+          <td class="helpline">Crisis Text Line</td>
+          <td class="helpline">Text <strong>HOME</strong> to <strong>741741</strong></td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="download-wrap">
+    <div class="dl-box">
+      <div style="font-size:37px;margin-bottom:10px; color:#A259F7;">🔓</div>
+      <div class="dl-title">Download Our Safety Checklist</div>
+      <div class="dl-desc">
+        Get our comprehensive safety checklist PDF, with detailed tips, emergency contacts,<br>
+        and action plans to stay safe in various situations.
+      </div>
+      <a href="checklist.pdf" class="btn dl" download>Download Free Checklist</a>
+    </div>
+  </div>
+</body>
+</html>
